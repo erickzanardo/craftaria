@@ -11,7 +11,7 @@ resolution: workspace
 dependencies:
   auth_repository:
     path: ../../packages/auth_repository
-  bloc: ^9.2.1
+  bloc: ^9.2.2
   craftaria_map:
     path: ../../packages/craftaria_map
   craftaria_protocol:
